@@ -141,8 +141,8 @@ Function</a>.</p>
 <span><span class="co">#&gt; R-squared and adjusted R-squared</span></span>
 <span><span class="co">#&gt; type = "mvn"</span></span>
 <span><span class="co">#&gt;        est     se     R  0.05%   0.5%   2.5%  97.5%  99.5% 99.95%</span></span>
-<span><span class="co">#&gt; rsq 0.8045 0.0561 20000 0.5067 0.6038 0.6605 0.8809 0.9025 0.9283</span></span>
-<span><span class="co">#&gt; adj 0.7906 0.0601 20000 0.4715 0.5755 0.6363 0.8724 0.8955 0.9232</span></span>
+<span><span class="co">#&gt; rsq 0.8045 0.0564 20000 0.5054 0.6024 0.6598 0.8810 0.9025 0.9283</span></span>
+<span><span class="co">#&gt; adj 0.7906 0.0604 20000 0.4700 0.5740 0.6356 0.8726 0.8955 0.9232</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/summary.html" class="external-link">summary</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">adf</span><span class="op">)</span></span>
 <span><span class="co">#&gt; Call:</span></span>
 <span><span class="co">#&gt; RSqMC(object = adf)</span></span>
@@ -150,17 +150,17 @@ Function</a>.</p>
 <span><span class="co">#&gt; R-squared and adjusted R-squared</span></span>
 <span><span class="co">#&gt; type = "adf"</span></span>
 <span><span class="co">#&gt;        est     se     R  0.05%   0.5%   2.5%  97.5%  99.5% 99.95%</span></span>
-<span><span class="co">#&gt; rsq 0.8045 0.0547 20000 0.5427 0.6122 0.6661 0.8796 0.9025 0.9212</span></span>
-<span><span class="co">#&gt; adj 0.7906 0.0586 20000 0.5100 0.5845 0.6423 0.8710 0.8956 0.9156</span></span>
+<span><span class="co">#&gt; rsq 0.8045 0.0548 20000 0.5408 0.6122 0.6661 0.8798 0.9027 0.9231</span></span>
+<span><span class="co">#&gt; adj 0.7906 0.0587 20000 0.5080 0.5845 0.6423 0.8712 0.8958 0.9177</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/summary.html" class="external-link">summary</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">hc3</span><span class="op">)</span></span>
 <span><span class="co">#&gt; Call:</span></span>
 <span><span class="co">#&gt; RSqMC(object = hc3)</span></span>
 <span><span class="co">#&gt; </span></span>
 <span><span class="co">#&gt; R-squared and adjusted R-squared</span></span>
 <span><span class="co">#&gt; type = "hc3"</span></span>
-<span><span class="co">#&gt;        est     se     R  0.05% 0.5%   2.5% 97.5%  99.5% 99.95%</span></span>
-<span><span class="co">#&gt; rsq 0.8045 0.0617 20000 0.4685 0.58 0.6481 0.888 0.9111 0.9382</span></span>
-<span><span class="co">#&gt; adj 0.7906 0.0662 20000 0.4306 0.55 0.6230 0.880 0.9048 0.9338</span></span></code></pre></div>
+<span><span class="co">#&gt;        est     se     R  0.05%   0.5%   2.5%  97.5%  99.5% 99.95%</span></span>
+<span><span class="co">#&gt; rsq 0.8045 0.0615 20000 0.4709 0.5846 0.6487 0.8874 0.9108 0.9376</span></span>
+<span><span class="co">#&gt; adj 0.7906 0.0659 20000 0.4331 0.5550 0.6236 0.8794 0.9045 0.9331</span></span></code></pre></div>
 </div>
 <div class="section level3">
 <h3 id="coef">coef<a class="anchor" aria-label="anchor" href="#coef"></a>
@@ -184,16 +184,16 @@ Function</a>.</p>
 <div class="sourceCode" id="cb12"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu">stats</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/r/stats/vcov.html" class="external-link">vcov</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">mvn</span><span class="op">)</span></span>
 <span><span class="co">#&gt;             rsq         adj</span></span>
-<span><span class="co">#&gt; rsq 0.003146481 0.003371229</span></span>
-<span><span class="co">#&gt; adj 0.003371229 0.003612031</span></span>
+<span><span class="co">#&gt; rsq 0.003177374 0.003404329</span></span>
+<span><span class="co">#&gt; adj 0.003404329 0.003647495</span></span>
 <span><span class="fu">stats</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/r/stats/vcov.html" class="external-link">vcov</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">adf</span><span class="op">)</span></span>
 <span><span class="co">#&gt;             rsq         adj</span></span>
-<span><span class="co">#&gt; rsq 0.002990290 0.003203882</span></span>
-<span><span class="co">#&gt; adj 0.003203882 0.003432730</span></span>
+<span><span class="co">#&gt; rsq 0.002999405 0.003213649</span></span>
+<span><span class="co">#&gt; adj 0.003213649 0.003443195</span></span>
 <span><span class="fu">stats</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/r/stats/vcov.html" class="external-link">vcov</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">hc3</span><span class="op">)</span></span>
 <span><span class="co">#&gt;             rsq         adj</span></span>
-<span><span class="co">#&gt; rsq 0.003812644 0.004084976</span></span>
-<span><span class="co">#&gt; adj 0.004084976 0.004376760</span></span></code></pre></div>
+<span><span class="co">#&gt; rsq 0.003782554 0.004052736</span></span>
+<span><span class="co">#&gt; adj 0.004052736 0.004342218</span></span></code></pre></div>
 </div>
 <div class="section level3">
 <h3 id="confint">confint<a class="anchor" aria-label="anchor" href="#confint"></a>
@@ -202,16 +202,16 @@ Function</a>.</p>
 <div class="sourceCode" id="cb13"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu">stats</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/r/stats/confint.html" class="external-link">confint</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">mvn</span>, level <span class="op">=</span> <span class="fl">0.95</span><span class="op">)</span></span>
 <span><span class="co">#&gt;         2.5 %    97.5 %</span></span>
-<span><span class="co">#&gt; rsq 0.6605064 0.8808726</span></span>
-<span><span class="co">#&gt; adj 0.6362568 0.8723635</span></span>
+<span><span class="co">#&gt; rsq 0.6598480 0.8810469</span></span>
+<span><span class="co">#&gt; adj 0.6355515 0.8725503</span></span>
 <span><span class="fu">stats</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/r/stats/confint.html" class="external-link">confint</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">adf</span>, level <span class="op">=</span> <span class="fl">0.95</span><span class="op">)</span></span>
 <span><span class="co">#&gt;         2.5 %    97.5 %</span></span>
-<span><span class="co">#&gt; rsq 0.6661370 0.8796453</span></span>
-<span><span class="co">#&gt; adj 0.6422896 0.8710486</span></span>
+<span><span class="co">#&gt; rsq 0.6661226 0.8798135</span></span>
+<span><span class="co">#&gt; adj 0.6422742 0.8712288</span></span>
 <span><span class="fu">stats</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/r/stats/confint.html" class="external-link">confint</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">hc3</span>, level <span class="op">=</span> <span class="fl">0.95</span><span class="op">)</span></span>
 <span><span class="co">#&gt;         2.5 %    97.5 %</span></span>
-<span><span class="co">#&gt; rsq 0.6480992 0.8879830</span></span>
-<span><span class="co">#&gt; adj 0.6229635 0.8799818</span></span></code></pre></div>
+<span><span class="co">#&gt; rsq 0.6486841 0.8874298</span></span>
+<span><span class="co">#&gt; adj 0.6235901 0.8793891</span></span></code></pre></div>
 </div>
 </div>
 <div class="section level2 unnumbered">

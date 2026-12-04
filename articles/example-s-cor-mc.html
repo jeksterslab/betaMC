@@ -141,9 +141,9 @@ the BetaMC Function</a>.</p>
 <span><span class="co">#&gt; Semipartial correlations</span></span>
 <span><span class="co">#&gt; type = "mvn"</span></span>
 <span><span class="co">#&gt;            est     se     R  0.05%   0.5%   2.5%  97.5%  99.5% 99.95%</span></span>
-<span><span class="co">#&gt; NARTIC  0.4312 0.0770 20000 0.1681 0.2291 0.2714 0.5706 0.6249 0.6961</span></span>
-<span><span class="co">#&gt; PCTGRT  0.3430 0.0740 20000 0.1211 0.1571 0.1955 0.4829 0.5364 0.6008</span></span>
-<span><span class="co">#&gt; PCTSUPP 0.2385 0.0704 20000 0.0279 0.0644 0.1000 0.3781 0.4271 0.4957</span></span>
+<span><span class="co">#&gt; NARTIC  0.4312 0.0769 20000 0.1681 0.2292 0.2716 0.5708 0.6245 0.6913</span></span>
+<span><span class="co">#&gt; PCTGRT  0.3430 0.0739 20000 0.1214 0.1569 0.1953 0.4828 0.5361 0.6008</span></span>
+<span><span class="co">#&gt; PCTSUPP 0.2385 0.0702 20000 0.0279 0.0652 0.1004 0.3783 0.4271 0.4956</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/summary.html" class="external-link">summary</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">adf</span><span class="op">)</span></span>
 <span><span class="co">#&gt; Call:</span></span>
 <span><span class="co">#&gt; SCorMC(object = adf)</span></span>
@@ -151,9 +151,9 @@ the BetaMC Function</a>.</p>
 <span><span class="co">#&gt; Semipartial correlations</span></span>
 <span><span class="co">#&gt; type = "adf"</span></span>
 <span><span class="co">#&gt;            est     se     R  0.05%   0.5%   2.5%  97.5%  99.5% 99.95%</span></span>
-<span><span class="co">#&gt; NARTIC  0.4312 0.0708 20000 0.1157 0.2112 0.2720 0.5495 0.5933 0.6477</span></span>
-<span><span class="co">#&gt; PCTGRT  0.3430 0.0708 20000 0.0882 0.1499 0.1919 0.4677 0.5159 0.5807</span></span>
-<span><span class="co">#&gt; PCTSUPP 0.2385 0.0695 20000 0.0032 0.0511 0.0955 0.3690 0.4164 0.4732</span></span>
+<span><span class="co">#&gt; NARTIC  0.4312 0.0708 20000 0.1152 0.2106 0.2716 0.5488 0.5939 0.6477</span></span>
+<span><span class="co">#&gt; PCTGRT  0.3430 0.0707 20000 0.0838 0.1499 0.1923 0.4675 0.5164 0.5807</span></span>
+<span><span class="co">#&gt; PCTSUPP 0.2385 0.0697 20000 0.0021 0.0525 0.0959 0.3696 0.4164 0.4732</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/summary.html" class="external-link">summary</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">hc3</span><span class="op">)</span></span>
 <span><span class="co">#&gt; Call:</span></span>
 <span><span class="co">#&gt; SCorMC(object = hc3)</span></span>
@@ -161,9 +161,9 @@ the BetaMC Function</a>.</p>
 <span><span class="co">#&gt; Semipartial correlations</span></span>
 <span><span class="co">#&gt; type = "hc3"</span></span>
 <span><span class="co">#&gt;            est     se     R   0.05%   0.5%   2.5%  97.5%  99.5% 99.95%</span></span>
-<span><span class="co">#&gt; NARTIC  0.4312 0.0865 20000  0.0487 0.1407 0.2215 0.5667 0.6167 0.6788</span></span>
-<span><span class="co">#&gt; PCTGRT  0.3430 0.0831 20000  0.0483 0.1056 0.1602 0.4879 0.5407 0.6078</span></span>
-<span><span class="co">#&gt; PCTSUPP 0.2385 0.0789 20000 -0.0346 0.0248 0.0774 0.3889 0.4472 0.5182</span></span></code></pre></div>
+<span><span class="co">#&gt; NARTIC  0.4312 0.0867 20000  0.0487 0.1407 0.2212 0.5673 0.6168 0.6783</span></span>
+<span><span class="co">#&gt; PCTGRT  0.3430 0.0830 20000  0.0483 0.1051 0.1601 0.4874 0.5407 0.6071</span></span>
+<span><span class="co">#&gt; PCTSUPP 0.2385 0.0785 20000 -0.0346 0.0256 0.0779 0.3869 0.4429 0.5182</span></span></code></pre></div>
 </div>
 <div class="section level3">
 <h3 id="coef">coef<a class="anchor" aria-label="anchor" href="#coef"></a>
@@ -186,20 +186,20 @@ the BetaMC Function</a>.</p>
 <p>Return the sampling covariance matrix.</p>
 <div class="sourceCode" id="cb12"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu">stats</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/r/stats/vcov.html" class="external-link">vcov</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">mvn</span><span class="op">)</span></span>
-<span><span class="co">#&gt;                NARTIC        PCTGRT       PCTSUPP</span></span>
-<span><span class="co">#&gt; NARTIC   0.0059268167 -0.0012858761 -0.0008769062</span></span>
-<span><span class="co">#&gt; PCTGRT  -0.0012858761  0.0054816608 -0.0007984442</span></span>
-<span><span class="co">#&gt; PCTSUPP -0.0008769062 -0.0007984442  0.0049547509</span></span>
-<span><span class="fu">stats</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/r/stats/vcov.html" class="external-link">vcov</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">adf</span><span class="op">)</span></span>
 <span><span class="co">#&gt;               NARTIC        PCTGRT       PCTSUPP</span></span>
-<span><span class="co">#&gt; NARTIC   0.005007964  0.0002532270 -0.0003993550</span></span>
-<span><span class="co">#&gt; PCTGRT   0.000253227  0.0050112638 -0.0006392964</span></span>
-<span><span class="co">#&gt; PCTSUPP -0.000399355 -0.0006392964  0.0048346776</span></span>
+<span><span class="co">#&gt; NARTIC   0.005911748 -0.0012545662 -0.0008469040</span></span>
+<span><span class="co">#&gt; PCTGRT  -0.001254566  0.0054578931 -0.0008101681</span></span>
+<span><span class="co">#&gt; PCTSUPP -0.000846904 -0.0008101681  0.0049212778</span></span>
+<span><span class="fu">stats</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/r/stats/vcov.html" class="external-link">vcov</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">adf</span><span class="op">)</span></span>
+<span><span class="co">#&gt;                NARTIC        PCTGRT       PCTSUPP</span></span>
+<span><span class="co">#&gt; NARTIC   0.0050145919  0.0002592215 -0.0003968950</span></span>
+<span><span class="co">#&gt; PCTGRT   0.0002592215  0.0049975601 -0.0006164261</span></span>
+<span><span class="co">#&gt; PCTSUPP -0.0003968950 -0.0006164261  0.0048570137</span></span>
 <span><span class="fu">stats</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/r/stats/vcov.html" class="external-link">vcov</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">hc3</span><span class="op">)</span></span>
 <span><span class="co">#&gt;                NARTIC        PCTGRT       PCTSUPP</span></span>
-<span><span class="co">#&gt; NARTIC   0.0074834730  0.0008353545 -0.0001597632</span></span>
-<span><span class="co">#&gt; PCTGRT   0.0008353545  0.0068996994 -0.0006074884</span></span>
-<span><span class="co">#&gt; PCTSUPP -0.0001597632 -0.0006074884  0.0062271316</span></span></code></pre></div>
+<span><span class="co">#&gt; NARTIC   0.0075156456  0.0008429340 -0.0001369903</span></span>
+<span><span class="co">#&gt; PCTGRT   0.0008429340  0.0068819512 -0.0006280195</span></span>
+<span><span class="co">#&gt; PCTSUPP -0.0001369903 -0.0006280195  0.0061672131</span></span></code></pre></div>
 </div>
 <div class="section level3">
 <h3 id="confint">confint<a class="anchor" aria-label="anchor" href="#confint"></a>
@@ -207,20 +207,20 @@ the BetaMC Function</a>.</p>
 <p>Return confidence intervals.</p>
 <div class="sourceCode" id="cb13"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu">stats</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/r/stats/confint.html" class="external-link">confint</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">mvn</span>, level <span class="op">=</span> <span class="fl">0.95</span><span class="op">)</span></span>
-<span><span class="co">#&gt;              2.5 %    97.5 %</span></span>
-<span><span class="co">#&gt; NARTIC  0.27143275 0.5705824</span></span>
-<span><span class="co">#&gt; PCTGRT  0.19549174 0.4829498</span></span>
-<span><span class="co">#&gt; PCTSUPP 0.09995168 0.3780812</span></span>
+<span><span class="co">#&gt;             2.5 %    97.5 %</span></span>
+<span><span class="co">#&gt; NARTIC  0.2715760 0.5708173</span></span>
+<span><span class="co">#&gt; PCTGRT  0.1953060 0.4827571</span></span>
+<span><span class="co">#&gt; PCTSUPP 0.1003839 0.3782758</span></span>
 <span><span class="fu">stats</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/r/stats/confint.html" class="external-link">confint</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">adf</span>, level <span class="op">=</span> <span class="fl">0.95</span><span class="op">)</span></span>
 <span><span class="co">#&gt;              2.5 %    97.5 %</span></span>
-<span><span class="co">#&gt; NARTIC  0.27204612 0.5494827</span></span>
-<span><span class="co">#&gt; PCTGRT  0.19192682 0.4676552</span></span>
-<span><span class="co">#&gt; PCTSUPP 0.09549401 0.3690050</span></span>
+<span><span class="co">#&gt; NARTIC  0.27160575 0.5488021</span></span>
+<span><span class="co">#&gt; PCTGRT  0.19230107 0.4674701</span></span>
+<span><span class="co">#&gt; PCTSUPP 0.09585628 0.3695572</span></span>
 <span><span class="fu">stats</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/r/stats/confint.html" class="external-link">confint</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">hc3</span>, level <span class="op">=</span> <span class="fl">0.95</span><span class="op">)</span></span>
 <span><span class="co">#&gt;              2.5 %    97.5 %</span></span>
-<span><span class="co">#&gt; NARTIC  0.22151770 0.5666784</span></span>
-<span><span class="co">#&gt; PCTGRT  0.16023810 0.4879101</span></span>
-<span><span class="co">#&gt; PCTSUPP 0.07737701 0.3889084</span></span></code></pre></div>
+<span><span class="co">#&gt; NARTIC  0.22118163 0.5672546</span></span>
+<span><span class="co">#&gt; PCTGRT  0.16008819 0.4874132</span></span>
+<span><span class="co">#&gt; PCTSUPP 0.07789346 0.3868841</span></span></code></pre></div>
 </div>
 </div>
 <div class="section level2 unnumbered">
