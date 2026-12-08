@@ -672,6 +672,44 @@ lapply(
         )
       }
     )
+
+    testthat::test_that(
+      desc = paste(text, "eigen and svd give the same draws"),
+      code = {
+        if (!exists(x = "nas1982")) {
+          try(
+            expr = utils::data(
+              "nas1982",
+              package = "betaMC"
+            ),
+            silent = TRUE
+          )
+        }
+        object <- stats::lm(
+          formula = QUALITY ~ NARTIC + PCTGRT + PCTSUPP,
+          data = nas1982
+        )
+        for (type in c("mvn", "adf", "hc3")) {
+          draws <- lapply(
+            X = c("eigen", "svd"),
+            FUN = function(decomposition) {
+              MC(
+                object = object,
+                R = 100L,
+                type = type,
+                decomposition = decomposition,
+                seed = 42
+              )$thetahatstar
+            }
+          )
+          testthat::expect_equal(
+            object = draws[[1]],
+            expected = draws[[2]],
+            tolerance = 1e-6
+          )
+        }
+      }
+    )
   },
   text = "test-betaMC-mc",
   tol = 0.05,

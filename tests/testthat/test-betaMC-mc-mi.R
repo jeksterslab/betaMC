@@ -718,6 +718,48 @@ lapply(
         )
       }
     )
+
+    testthat::test_that(
+      desc = paste(text, "amelia object and its list of data sets"),
+      code = {
+        testthat::skip_if_not_installed(pkg = "Amelia")
+        if (!exists(x = "nas1982")) {
+          try(
+            expr = utils::data(
+              "nas1982",
+              package = "betaMC"
+            ),
+            silent = TRUE
+          )
+        }
+        df <- nas1982[, c("QUALITY", "NARTIC", "PCTGRT", "PCTSUPP")]
+        df[1:5, "NARTIC"] <- NA
+        df[6:10, "PCTGRT"] <- NA
+        set.seed(seed = 42)
+        mi <- Amelia::amelia(x = df, m = 5, p2s = 0)
+        object <- stats::lm(
+          formula = QUALITY ~ NARTIC + PCTGRT + PCTSUPP,
+          data = df
+        )
+        out <- MCMI(object = object, mi = mi, R = R, seed = 42)
+        out_list <- MCMI(
+          object = object,
+          mi = lapply(X = seq_len(length.out = 5), FUN = function(m) {
+            mi$imputations[[m]]
+          }),
+          R = R,
+          seed = 42
+        )
+        testthat::expect_equal(
+          object = out$thetahatstar,
+          expected = out_list$thetahatstar
+        )
+        testthat::expect_equal(
+          object = coef(object = BetaMC(object = out)),
+          expected = coef(object = BetaMC(object = out_list))
+        )
+      }
+    )
   },
   text = "test-betaMC-mc-mi",
   tol = 0.05,

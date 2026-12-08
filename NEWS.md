@@ -7,7 +7,12 @@
 - New `SCorSqMC()`: the image of a signed-semipartial interval under squaring.
 - Faster Monte Carlo: the draws are screened and the effect sizes
   computed in C++ (Rcpp, RcppArmadillo), once per `MC()` or `MCMI()`
-  call. The draws are the same as before for the same seed.
+  call.
+- `decomposition = "eigen"` (the default) uses the symmetric square root of
+  the sampling variance-covariance matrix (randomGaussian 0.9.5). The draws
+  no longer depend on the signs of the eigenvectors, which are arbitrary and
+  can change with the number of BLAS threads. Results for a fixed seed
+  differ from 1.3.4 within Monte Carlo error.
 - The `thetahatstar` elements of `mc` and `betamc` objects are now
   matrices (one draw per row) instead of lists. `mc` objects also hold
   `vechsigmacap` and `es`.
@@ -20,8 +25,7 @@
 - The internal copies from linearAlgebra 0.0.5 (a faster duplication matrix
   and its inverse), nBootstrap 0.1.0 (quantiles in C++), strRegression
   0.0.2, and processLM 0.0.11 are current. The pseudo-inverse of the
-  duplication matrix is now exact, so results for a fixed seed may differ
-  slightly from 1.3.4; the difference is within Monte Carlo error.
+  duplication matrix is now exact.
 
 ## Patch
 
@@ -44,9 +48,10 @@
   2010), as `DeltaRSqSandwich()` and `DeltaRSqNB()` do.
 - `MC()` and `MCMI()` return `screen`, the counts of the screened Monte Carlo draws: requested, retained, rejected
   (inadmissible first-pass draws), redraws, and exhausted (dropped after 1000 failed redraws).
-  The draws are unchanged.
 - Internal copies refreshed from semmcci 1.1.7 (`1076264`: `.ThetaHatStarScreen()` counts the draws; its redraws use
   the same `pd` and `tol` as the first pass) and processLM 0.0.12 (`d6e0211`: `.MCLM()` returns the counts).
+- The `MCMI()` example runs only when `mice` is installed. `betaDelta`, `betaSandwich`, and `betaNB` are no longer in
+  `Suggests` (they were not used).
 
 # betaMC 1.3.4
 

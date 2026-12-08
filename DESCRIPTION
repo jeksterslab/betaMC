@@ -39,8 +39,5 @@ Suggests:
     testthat,
     MASS,
     mice,
-    Amelia,
-    betaDelta,
-    betaSandwich,
-    betaNB
+    Amelia
 Config/roxygen2/version: 8.1.2.9000

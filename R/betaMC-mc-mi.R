@@ -85,7 +85,7 @@
 #' *Communication Methods and Measures*, *6*(2), 77--98.
 #' \doi{10.1080/19312458.2012.679848}
 #'
-#' @examples
+#' @examplesIf requireNamespace("mice", quietly = TRUE)
 #' # Data ---------------------------------------------------------------------
 #' data("nas1982", package = "betaMC")
 #' # data set with missing values
