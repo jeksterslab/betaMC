@@ -140,9 +140,9 @@ Function</a>.</p>
 <span><span class="co">#&gt; Improvement in R-squared</span></span>
 <span><span class="co">#&gt; type = "mvn"</span></span>
 <span><span class="co">#&gt;            est     se     R  0.05%   0.5%   2.5%  97.5%  99.5% 99.95%</span></span>
-<span><span class="co">#&gt; NARTIC  0.1859 0.0656 20000 0.0299 0.0489 0.0720 0.3290 0.3856 0.4507</span></span>
-<span><span class="co">#&gt; PCTGRT  0.1177 0.0508 20000 0.0116 0.0251 0.0384 0.2340 0.2872 0.3467</span></span>
-<span><span class="co">#&gt; PCTSUPP 0.0569 0.0339 20000 0.0003 0.0046 0.0107 0.1396 0.1800 0.2489</span></span>
+<span><span class="co">#&gt; NARTIC  0.1859 0.0659 20000 0.0326 0.0527 0.0728 0.3279 0.3934 0.4819</span></span>
+<span><span class="co">#&gt; PCTGRT  0.1177 0.0508 20000 0.0145 0.0247 0.0380 0.2340 0.2876 0.3693</span></span>
+<span><span class="co">#&gt; PCTSUPP 0.0569 0.0338 20000 0.0004 0.0043 0.0105 0.1406 0.1802 0.2332</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/summary.html" class="external-link">summary</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">adf</span><span class="op">)</span></span>
 <span><span class="co">#&gt; Call:</span></span>
 <span><span class="co">#&gt; DeltaRSqMC(object = adf)</span></span>
@@ -150,9 +150,9 @@ Function</a>.</p>
 <span><span class="co">#&gt; Improvement in R-squared</span></span>
 <span><span class="co">#&gt; type = "adf"</span></span>
 <span><span class="co">#&gt;            est     se     R  0.05%   0.5%   2.5%  97.5%  99.5% 99.95%</span></span>
-<span><span class="co">#&gt; NARTIC  0.1859 0.0583 20000 0.0137 0.0443 0.0729 0.3028 0.3533 0.4149</span></span>
-<span><span class="co">#&gt; PCTGRT  0.1177 0.0472 20000 0.0096 0.0231 0.0368 0.2212 0.2638 0.3186</span></span>
-<span><span class="co">#&gt; PCTSUPP 0.0569 0.0334 20000 0.0001 0.0027 0.0088 0.1367 0.1778 0.2239</span></span>
+<span><span class="co">#&gt; NARTIC  0.1859 0.0583 20000 0.0144 0.0442 0.0738 0.3006 0.3503 0.4056</span></span>
+<span><span class="co">#&gt; PCTGRT  0.1177 0.0469 20000 0.0094 0.0227 0.0371 0.2184 0.2627 0.3110</span></span>
+<span><span class="co">#&gt; PCTSUPP 0.0569 0.0331 20000 0.0001 0.0027 0.0093 0.1364 0.1730 0.2253</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/summary.html" class="external-link">summary</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">hc3</span><span class="op">)</span></span>
 <span><span class="co">#&gt; Call:</span></span>
 <span><span class="co">#&gt; DeltaRSqMC(object = hc3)</span></span>
@@ -160,9 +160,9 @@ Function</a>.</p>
 <span><span class="co">#&gt; Improvement in R-squared</span></span>
 <span><span class="co">#&gt; type = "hc3"</span></span>
 <span><span class="co">#&gt;            est     se     R  0.05%   0.5%   2.5%  97.5%  99.5% 99.95%</span></span>
-<span><span class="co">#&gt; NARTIC  0.1859 0.0681 20000 0.0020 0.0170 0.0495 0.3177 0.3767 0.4311</span></span>
-<span><span class="co">#&gt; PCTGRT  0.1177 0.0540 20000 0.0013 0.0107 0.0265 0.2338 0.2901 0.3692</span></span>
-<span><span class="co">#&gt; PCTSUPP 0.0569 0.0373 20000 0.0000 0.0011 0.0064 0.1481 0.1925 0.2652</span></span></code></pre></div>
+<span><span class="co">#&gt; NARTIC  0.1859 0.0690 20000 0.0032 0.0185 0.0507 0.3226 0.3811 0.4640</span></span>
+<span><span class="co">#&gt; PCTGRT  0.1177 0.0547 20000 0.0013 0.0114 0.0262 0.2366 0.2953 0.3738</span></span>
+<span><span class="co">#&gt; PCTSUPP 0.0569 0.0378 20000 0.0000 0.0011 0.0059 0.1520 0.1983 0.2490</span></span></code></pre></div>
 </div>
 <div class="section level3">
 <h3 id="coef">coef<a class="anchor" aria-label="anchor" href="#coef"></a>
@@ -186,19 +186,19 @@ Function</a>.</p>
 <div class="sourceCode" id="cb12"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu">stats</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/r/stats/vcov.html" class="external-link">vcov</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">mvn</span><span class="op">)</span></span>
 <span><span class="co">#&gt;                NARTIC        PCTGRT       PCTSUPP</span></span>
-<span><span class="co">#&gt; NARTIC   0.0043074664 -0.0006946688 -0.0003606126</span></span>
-<span><span class="co">#&gt; PCTGRT  -0.0006946688  0.0025758293 -0.0002362047</span></span>
-<span><span class="co">#&gt; PCTSUPP -0.0003606126 -0.0002362047  0.0011524040</span></span>
+<span><span class="co">#&gt; NARTIC   0.0043430596 -0.0007036790 -0.0003428453</span></span>
+<span><span class="co">#&gt; PCTGRT  -0.0007036790  0.0025781777 -0.0002462648</span></span>
+<span><span class="co">#&gt; PCTSUPP -0.0003428453 -0.0002462648  0.0011445577</span></span>
 <span><span class="fu">stats</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/r/stats/vcov.html" class="external-link">vcov</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">adf</span><span class="op">)</span></span>
 <span><span class="co">#&gt;                NARTIC        PCTGRT       PCTSUPP</span></span>
-<span><span class="co">#&gt; NARTIC   3.404617e-03  4.612882e-05 -0.0001580908</span></span>
-<span><span class="co">#&gt; PCTGRT   4.612882e-05  2.226522e-03 -0.0001956553</span></span>
-<span><span class="co">#&gt; PCTSUPP -1.580908e-04 -1.956553e-04  0.0011161151</span></span>
+<span><span class="co">#&gt; NARTIC   3.394949e-03  5.332885e-05 -0.0001324301</span></span>
+<span><span class="co">#&gt; PCTGRT   5.332885e-05  2.198195e-03 -0.0002065641</span></span>
+<span><span class="co">#&gt; PCTSUPP -1.324301e-04 -2.065641e-04  0.0010950183</span></span>
 <span><span class="fu">stats</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/r/stats/vcov.html" class="external-link">vcov</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">hc3</span><span class="op">)</span></span>
 <span><span class="co">#&gt;                NARTIC        PCTGRT       PCTSUPP</span></span>
-<span><span class="co">#&gt; NARTIC   4.640667e-03  0.0001959007 -2.952555e-05</span></span>
-<span><span class="co">#&gt; PCTGRT   1.959007e-04  0.0029156679 -1.953027e-04</span></span>
-<span><span class="co">#&gt; PCTSUPP -2.952555e-05 -0.0001953027  1.389998e-03</span></span></code></pre></div>
+<span><span class="co">#&gt; NARTIC   4.758199e-03  0.0001449928 -6.424352e-05</span></span>
+<span><span class="co">#&gt; PCTGRT   1.449928e-04  0.0029936063 -1.859524e-04</span></span>
+<span><span class="co">#&gt; PCTSUPP -6.424352e-05 -0.0001859524  1.432158e-03</span></span></code></pre></div>
 </div>
 <div class="section level3">
 <h3 id="confint">confint<a class="anchor" aria-label="anchor" href="#confint"></a>
@@ -207,19 +207,19 @@ Function</a>.</p>
 <div class="sourceCode" id="cb13"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu">stats</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/r/stats/confint.html" class="external-link">confint</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">mvn</span>, level <span class="op">=</span> <span class="fl">0.95</span><span class="op">)</span></span>
 <span><span class="co">#&gt;              2.5 %    97.5 %</span></span>
-<span><span class="co">#&gt; NARTIC  0.07203962 0.3289978</span></span>
-<span><span class="co">#&gt; PCTGRT  0.03837774 0.2340088</span></span>
-<span><span class="co">#&gt; PCTSUPP 0.01072673 0.1395875</span></span>
+<span><span class="co">#&gt; NARTIC  0.07283080 0.3279249</span></span>
+<span><span class="co">#&gt; PCTGRT  0.03802129 0.2339539</span></span>
+<span><span class="co">#&gt; PCTSUPP 0.01054284 0.1406340</span></span>
 <span><span class="fu">stats</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/r/stats/confint.html" class="external-link">confint</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">adf</span>, level <span class="op">=</span> <span class="fl">0.95</span><span class="op">)</span></span>
 <span><span class="co">#&gt;               2.5 %    97.5 %</span></span>
-<span><span class="co">#&gt; NARTIC  0.072861942 0.3027791</span></span>
-<span><span class="co">#&gt; PCTGRT  0.036796841 0.2212350</span></span>
-<span><span class="co">#&gt; PCTSUPP 0.008828175 0.1367070</span></span>
+<span><span class="co">#&gt; NARTIC  0.073803065 0.3006344</span></span>
+<span><span class="co">#&gt; PCTGRT  0.037110530 0.2183874</span></span>
+<span><span class="co">#&gt; PCTSUPP 0.009287505 0.1363751</span></span>
 <span><span class="fu">stats</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/r/stats/confint.html" class="external-link">confint</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">hc3</span>, level <span class="op">=</span> <span class="fl">0.95</span><span class="op">)</span></span>
 <span><span class="co">#&gt;               2.5 %    97.5 %</span></span>
-<span><span class="co">#&gt; NARTIC  0.049518793 0.3177486</span></span>
-<span><span class="co">#&gt; PCTGRT  0.026522453 0.2338050</span></span>
-<span><span class="co">#&gt; PCTSUPP 0.006403343 0.1480521</span></span></code></pre></div>
+<span><span class="co">#&gt; NARTIC  0.050656598 0.3226206</span></span>
+<span><span class="co">#&gt; PCTGRT  0.026199432 0.2366119</span></span>
+<span><span class="co">#&gt; PCTSUPP 0.005897063 0.1520486</span></span></code></pre></div>
 </div>
 </div>
 <div class="section level2 unnumbered">

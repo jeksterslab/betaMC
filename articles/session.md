@@ -33,7 +33,7 @@
 `#> [1] microbenchmark_1.5.0 boot_1.3-32          betaMC_1.3.5        `\
 `#> `\
 `#> loaded via a namespace (and not attached):`\
-`#>  [1] vctrs_0.7.3      progressr_1.1.0  rProject_0.0.91  cli_3.6.6.9000  `\
+`#>  [1] vctrs_0.7.3      progressr_1.1.0  rProject_0.0.95  cli_3.6.6.9000  `\
 `#>  [5] knitr_1.52       rlang_1.3.0      xfun_0.63        otel_0.3.0      `\
 `#>  [9] purrr_1.2.2      generics_0.1.4   mice_3.20.0      glue_1.8.1      `\
 `#> [13] backports_1.5.1  nnet_7.3-21      rprojroot_2.1.1  grid_4.6.2      `\
@@ -48,7 +48,7 @@
 `utils``::`[`installed.packages`](https://rdrr.io/r/utils/installed.packages.html)`(``)``[``, `[`c`](https://rdrr.io/r/base/c.html)`(``"Package"``, ``"Version"``)``]`\
 `#>                   Package             Version     `\
 `#> betaMC            "betaMC"            "1.3.5"     `\
-`#> rProject          "rProject"          "0.0.91"    `\
+`#> rProject          "rProject"          "0.0.95"    `\
 `#> abind             "abind"             "1.4-8"     `\
 `#> Amelia            "Amelia"            "1.8.3"     `\
 `#> arm               "arm"               "1.15-4"    `\
@@ -342,7 +342,7 @@
 `#> roxygen2          "roxygen2"          "8.1.2.9000"`\
 `#> rpf               "rpf"               "1.0.15"    `\
 `#> RPostgres         "RPostgres"         "1.4.10"    `\
-`#> rProject          "rProject"          "0.0.91"    `\
+`#> rProject          "rProject"          "0.0.95"    `\
 `#> rprojroot         "rprojroot"         "2.1.1"     `\
 `#> rsample           "rsample"           "1.3.2"     `\
 `#> RSQLite           "RSQLite"           "3.54.1"    `\
@@ -468,7 +468,7 @@
     #> Socket(s):                               1
     #> Stepping:                                0
     #> Frequency boost:                         enabled
-    #> CPU(s) scaling MHz:                      58%
+    #> CPU(s) scaling MHz:                      67%
     #> CPU max MHz:                             5060.9761
     #> CPU min MHz:                             1219.5129
     #> BogoMIPS:                                4990.76
@@ -503,6 +503,6 @@
 ## Memory
 
     #>                total        used        free      shared  buff/cache   available
-    #> Mem:            44Gi       3.8Gi        17Gi        13Mi        24Gi        40Gi
-    #> Swap:           22Gi          0B        22Gi
-    #> Total:          66Gi       3.8Gi        39Gi
+    #> Mem:            44Gi       8.5Gi        13Gi        12Mi        22Gi        36Gi
+    #> Swap:           22Gi       776Ki        22Gi
+    #> Total:          66Gi       8.5Gi        36Gi

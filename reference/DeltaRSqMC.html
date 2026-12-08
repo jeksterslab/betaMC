@@ -171,9 +171,9 @@ The effect of nonnormality.
 <span class="r-out co"><span class="r-pr">#&gt;</span> Improvement in R-squared</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> type = "hc3"</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>            est     se   R   2.5%  97.5%</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> NARTIC  0.1859 0.0679 100 0.0442 0.2932</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> PCTGRT  0.1177 0.0562 100 0.0136 0.2230</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> PCTSUPP 0.0569 0.0318 100 0.0134 0.1272</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> NARTIC  0.1859 0.0682 100 0.0639 0.3046</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> PCTGRT  0.1177 0.0538 100 0.0279 0.2355</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> PCTSUPP 0.0569 0.0357 100 0.0106 0.1401</span>
 <span class="r-in"><span><span class="fu"><a href="https://rdrr.io/r/base/summary.html" class="external-link">summary</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">out</span><span class="op">)</span></span></span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> Call:</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> DeltaRSqMC(object = mc, alpha = 0.05)</span>
@@ -181,22 +181,22 @@ The effect of nonnormality.
 <span class="r-out co"><span class="r-pr">#&gt;</span> Improvement in R-squared</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> type = "hc3"</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>            est     se   R   2.5%  97.5%</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> NARTIC  0.1859 0.0679 100 0.0442 0.2932</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> PCTGRT  0.1177 0.0562 100 0.0136 0.2230</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> PCTSUPP 0.0569 0.0318 100 0.0134 0.1272</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> NARTIC  0.1859 0.0682 100 0.0639 0.3046</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> PCTGRT  0.1177 0.0538 100 0.0279 0.2355</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> PCTSUPP 0.0569 0.0357 100 0.0106 0.1401</span>
 <span class="r-in"><span><span class="fu"><a href="https://rdrr.io/r/stats/coef.html" class="external-link">coef</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">out</span><span class="op">)</span></span></span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>    NARTIC    PCTGRT   PCTSUPP </span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> 0.1858925 0.1176542 0.0568722 </span>
 <span class="r-in"><span><span class="fu"><a href="https://rdrr.io/r/stats/vcov.html" class="external-link">vcov</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">out</span><span class="op">)</span></span></span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>                NARTIC       PCTGRT       PCTSUPP</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> NARTIC   4.605450e-03 2.708872e-04 -3.484382e-05</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> PCTGRT   2.708872e-04 3.155103e-03  3.317709e-05</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> PCTSUPP -3.484382e-05 3.317709e-05  1.013640e-03</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>                NARTIC        PCTGRT       PCTSUPP</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> NARTIC   0.0046561558 -0.0003976879 -0.0001353329</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> PCTGRT  -0.0003976879  0.0028987427 -0.0002635821</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> PCTSUPP -0.0001353329 -0.0002635821  0.0012773511</span>
 <span class="r-in"><span><span class="fu"><a href="https://rdrr.io/r/stats/confint.html" class="external-link">confint</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">out</span>, level <span class="op">=</span> <span class="fl">0.95</span><span class="op">)</span></span></span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>              2.5 %    97.5 %</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> NARTIC  0.04416496 0.2931815</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> PCTGRT  0.01363412 0.2229883</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> PCTSUPP 0.01337168 0.1272339</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> NARTIC  0.06389572 0.3046194</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> PCTGRT  0.02790972 0.2354744</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> PCTSUPP 0.01063435 0.1401216</span>
 <span class="r-in"><span></span></span>
 </code></pre></div>
     </div>

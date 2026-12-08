@@ -206,9 +206,9 @@ Advantages of Monte Carlo confidence intervals for indirect effects.
 <span class="r-out co"><span class="r-pr">#&gt;</span> Standardized regression slopes</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> type = "hc3"</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>            est     se   R   2.5%  97.5%</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> NARTIC  0.4951 0.0805 100 0.3107 0.6135</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> PCTGRT  0.3915 0.0810 100 0.2495 0.5347</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> PCTSUPP 0.2632 0.0730 100 0.1307 0.4055</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> NARTIC  0.4951 0.0833 100 0.3400 0.6259</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> PCTGRT  0.3915 0.0852 100 0.2107 0.5502</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> PCTSUPP 0.2632 0.0807 100 0.1198 0.4159</span>
 <span class="r-in"><span><span class="fu"><a href="https://rdrr.io/r/base/summary.html" class="external-link">summary</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">out</span><span class="op">)</span></span></span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> Call:</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> BetaMC(object = mc, alpha = 0.05)</span>
@@ -216,22 +216,22 @@ Advantages of Monte Carlo confidence intervals for indirect effects.
 <span class="r-out co"><span class="r-pr">#&gt;</span> Standardized regression slopes</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> type = "hc3"</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>            est     se   R   2.5%  97.5%</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> NARTIC  0.4951 0.0805 100 0.3107 0.6135</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> PCTGRT  0.3915 0.0810 100 0.2495 0.5347</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> PCTSUPP 0.2632 0.0730 100 0.1307 0.4055</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> NARTIC  0.4951 0.0833 100 0.3400 0.6259</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> PCTGRT  0.3915 0.0852 100 0.2107 0.5502</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> PCTSUPP 0.2632 0.0807 100 0.1198 0.4159</span>
 <span class="r-in"><span><span class="fu"><a href="https://rdrr.io/r/stats/coef.html" class="external-link">coef</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">out</span><span class="op">)</span></span></span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>    NARTIC    PCTGRT   PCTSUPP </span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> 0.4951451 0.3914887 0.2632477 </span>
 <span class="r-in"><span><span class="fu"><a href="https://rdrr.io/r/stats/vcov.html" class="external-link">vcov</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">out</span><span class="op">)</span></span></span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>               NARTIC       PCTGRT      PCTSUPP</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> NARTIC   0.006474424 -0.003611896 -0.002023361</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> PCTGRT  -0.003611896  0.006565249 -0.001581942</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> PCTSUPP -0.002023361 -0.001581942  0.005336272</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> NARTIC   0.006938752 -0.004074533 -0.002011092</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> PCTGRT  -0.004074533  0.007257778 -0.002371779</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> PCTSUPP -0.002011092 -0.002371779  0.006517115</span>
 <span class="r-in"><span><span class="fu"><a href="https://rdrr.io/r/stats/confint.html" class="external-link">confint</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">out</span>, level <span class="op">=</span> <span class="fl">0.95</span><span class="op">)</span></span></span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>             2.5 %    97.5 %</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> NARTIC  0.3106786 0.6134972</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> PCTGRT  0.2494813 0.5346903</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> PCTSUPP 0.1306721 0.4055249</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> NARTIC  0.3400126 0.6258662</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> PCTGRT  0.2107295 0.5501770</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> PCTSUPP 0.1198106 0.4158947</span>
 <span class="r-in"><span></span></span>
 </code></pre></div>
     </div>

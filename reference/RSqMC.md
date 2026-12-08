@@ -107,8 +107,8 @@ print(x = out)
 #> R-squared and adjusted R-squared
 #> type = "hc3"
 #>        est     se   R   2.5%  97.5%
-#> rsq 0.8045 0.0589 100 0.6534 0.8809
-#> adj 0.7906 0.0631 100 0.6286 0.8724
+#> rsq 0.8045 0.0583 100 0.6668 0.8768
+#> adj 0.7906 0.0624 100 0.6430 0.8680
 summary(object = out)
 #> Call:
 #> RSqMC(object = mc, alpha = 0.05)
@@ -116,17 +116,17 @@ summary(object = out)
 #> R-squared and adjusted R-squared
 #> type = "hc3"
 #>        est     se   R   2.5%  97.5%
-#> rsq 0.8045 0.0589 100 0.6534 0.8809
-#> adj 0.7906 0.0631 100 0.6286 0.8724
+#> rsq 0.8045 0.0583 100 0.6668 0.8768
+#> adj 0.7906 0.0624 100 0.6430 0.8680
 coef(object = out)
 #>       rsq       adj 
 #> 0.8045263 0.7905638 
 vcov(object = out)
 #>             rsq         adj
-#> rsq 0.003463417 0.003710804
-#> adj 0.003710804 0.003975862
+#> rsq 0.003393114 0.003635479
+#> adj 0.003635479 0.003895156
 confint(object = out, level = 0.95)
 #>         2.5 %    97.5 %
-#> rsq 0.6533782 0.8809066
-#> adj 0.6286195 0.8724000
+#> rsq 0.6668449 0.8768241
+#> adj 0.6430481 0.8680258
 ```

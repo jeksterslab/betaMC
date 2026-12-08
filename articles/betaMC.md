@@ -92,9 +92,9 @@ function from the `betaMC` package.
 `#> Standardized regression slopes`\
 `#> type = "mvn"`\
 `#>            est     se     R   2.5%  97.5%`\
-`#> NARTIC  0.4951 0.0755 20000 0.3393 0.6334`\
-`#> PCTGRT  0.3915 0.0765 20000 0.2376 0.5374`\
-`#> PCTSUPP 0.2632 0.0744 20000 0.1182 0.4087`
+`#> NARTIC  0.4951 0.0756 20000 0.3400 0.6333`\
+`#> PCTGRT  0.3915 0.0765 20000 0.2379 0.5360`\
+`#> PCTSUPP 0.2632 0.0745 20000 0.1161 0.4113`
 
 ## Other Features
 
