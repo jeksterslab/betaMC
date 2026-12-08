@@ -139,6 +139,7 @@ The draws are generated from
 model-implied covariance matrix.
 }
 \examples{
+\dontshow{if (requireNamespace("mice", quietly = TRUE)) withAutoprint(\{ # examplesIf}
 # Data ---------------------------------------------------------------------
 data("nas1982", package = "betaMC")
 # data set with missing values
@@ -174,7 +175,7 @@ mc
 #   - RSqMC
 #   - SCorMC
 #   - SCorSqMC
-
+\dontshow{\}) # examplesIf}
 }
 \references{
 Dudgeon, P. (2017).
