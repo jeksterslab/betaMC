@@ -36,11 +36,13 @@
 #' @family Structure of Regression Functions
 #' @keywords strRegression internal
 #' @noRd
-.BetaStarSelectofVechSigmaMat <- function(betastar,
-                                          vechsigmacap,
-                                          k,
-                                          std_y = TRUE,
-                                          std_x) {
+.BetaStarSelectofVechSigmaMat <- function(
+  betastar,
+  vechsigmacap,
+  k,
+  std_y = TRUE,
+  std_x
+) {
   diags <- .DiagofVech(
     x = seq_len(length.out = ncol(x = vechsigmacap)),
     k = k,

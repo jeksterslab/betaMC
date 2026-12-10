@@ -47,10 +47,12 @@
 #' @family gammaADF Functions
 #' @keywords gammaADF gamma internal
 #' @noRd
-.GammaADFUnbiased <- function(gammacapadf_consistent,
-                              gammacapmvn_consistent,
-                              vechsigmacap_consistent,
-                              n) {
+.GammaADFUnbiased <- function(
+  gammacapadf_consistent,
+  gammacapmvn_consistent,
+  vechsigmacap_consistent,
+  n
+) {
   (
     (
       (

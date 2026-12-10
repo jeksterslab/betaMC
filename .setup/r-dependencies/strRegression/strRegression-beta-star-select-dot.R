@@ -38,11 +38,13 @@
 #' @family Structure of Regression Functions
 #' @keywords strRegression internal
 #' @noRd
-.BetaStarSelect <- function(betastar,
-                            sigmay,
-                            sigmax,
-                            std_y = TRUE,
-                            std_x) {
+.BetaStarSelect <- function(
+  betastar,
+  sigmay,
+  sigmax,
+  std_y = TRUE,
+  std_x
+) {
   if (is.matrix(x = betastar)) {
     betastar * sigmay^(1 - std_y) * (
       sigmax^matrix(

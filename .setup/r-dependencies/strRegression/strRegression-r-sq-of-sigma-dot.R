@@ -23,8 +23,10 @@
 #' @family R-squared Functions
 #' @keywords strRegression rsq internal
 #' @noRd
-.RSqofSigma <- function(sigmacap,
-                        k) {
+.RSqofSigma <- function(
+  sigmacap,
+  k
+) {
   1 - (
     det(x = sigmacap) / det(
       x = sigmacap[

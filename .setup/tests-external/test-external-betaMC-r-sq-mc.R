@@ -1,13 +1,7 @@
 ## ---- test-external-betaMC-r-sq-mc
 lapply(
   X = 1,
-  FUN = function(i,
-                 text,
-                 tol,
-                 n,
-                 p,
-                 beta,
-                 R) {
+  FUN = function(i, text, tol, n, p, beta, R) {
     # This test is based on the assumption
     # that the sampling covariance matrix
     # for all the methods are asymptotically equivalent

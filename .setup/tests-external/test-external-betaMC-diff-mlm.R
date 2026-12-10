@@ -1,10 +1,7 @@
 ## ---- test-external-betaMC-diff-mlm
 lapply(
   X = 1,
-  FUN = function(i,
-                 text,
-                 n,
-                 tol) {
+  FUN = function(i, text, n, tol) {
     set.seed(seed = 42)
     message(text)
     if (!exists(x = "nas1982")) {
@@ -29,7 +26,10 @@ lapply(
         empirical = TRUE
       )
     )
-    object <- stats::lm(formula = QUALITY ~ NARTIC + PCTGRT + PCTSUPP, data = df)
+    object <- stats::lm(
+      formula = QUALITY ~ NARTIC + PCTGRT + PCTSUPP,
+      data = df
+    )
     diff <- DiffBetaMC(object = MC(object = object, type = "hc0"))
     model <- paste(
       "QUALITY ~ b1 * NARTIC + b2 * PCTGRT + b3 * PCTSUPP;",
@@ -40,7 +40,9 @@ lapply(
       data = df,
       estimator = "MLM"
     )
-    std <- semmcci:::summary.semmcci(semmcci::MCStd(mc = semmcci::MC(lav = lav)))
+    std <- semmcci:::summary.semmcci(
+      object = semmcci::MCStd(mc = semmcci::MC(lav = lav))
+    )
     testthat::test_that(
       desc = paste(text, "coef"),
       code = {
@@ -48,7 +50,8 @@ lapply(
         testthat::expect_true(
           object = all(
             abs(
-              x = stats::coef(object = diff) - std[c("diff12", "diff13", "diff23"), "est"]
+              x = stats::coef(object = diff) -
+                std[c("diff12", "diff13", "diff23"), "est"]
             ) <= tol
           )
         )
@@ -61,7 +64,8 @@ lapply(
         testthat::expect_true(
           object = all(
             abs(
-              x = sqrt(x = diag(x = stats::vcov(object = diff))) - std[c("diff12", "diff13", "diff23"), "se"]
+              x = sqrt(x = diag(x = stats::vcov(object = diff))) -
+                std[c("diff12", "diff13", "diff23"), "se"]
             ) <= tol
           )
         )
@@ -74,7 +78,8 @@ lapply(
         testthat::expect_true(
           object = all(
             abs(
-              x = stats::confint(object = diff)[, 1] - std[c("diff12", "diff13", "diff23"), "2.5%"]
+              x = stats::confint(object = diff)[, 1] -
+                std[c("diff12", "diff13", "diff23"), "2.5%"]
             ) <= tol
           )
         )
@@ -87,7 +92,8 @@ lapply(
         testthat::expect_true(
           object = all(
             abs(
-              x = stats::confint(object = diff)[, 2] - std[c("diff12", "diff13", "diff23"), "97.5%"]
+              x = stats::confint(object = diff)[, 2] -
+                std[c("diff12", "diff13", "diff23"), "97.5%"]
             ) <= tol
           )
         )

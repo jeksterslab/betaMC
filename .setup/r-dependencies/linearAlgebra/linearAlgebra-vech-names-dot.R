@@ -19,8 +19,10 @@
 #' @family Vectorization Functions
 #' @keywords linearAlgebra vectorization internal
 #' @noRd
-.VechNames <- function(x,
-                       sep = ".") {
+.VechNames <- function(
+  x,
+  sep = "."
+) {
   out <- outer(
     X = x,
     Y = x,

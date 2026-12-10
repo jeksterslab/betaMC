@@ -26,8 +26,10 @@
 #'
 #' @keywords methods
 #' @export
-print.mc <- function(x,
-                     ...) {
+print.mc <- function(
+  x,
+  ...
+) {
   cat("Call:\n")
   base::print(x = x$call)
   cat(
@@ -90,9 +92,11 @@ print.mc <- function(x,
 #'
 #' @keywords methods
 #' @export
-summary.mc <- function(object,
-                       digits = 4,
-                       ...) {
+summary.mc <- function(
+  object,
+  digits = 4,
+  ...
+) {
   varnames <- c(
     paste0("b", seq_len(length.out = object$lm_process$p)),
     "sigmasq",
@@ -160,8 +164,10 @@ summary.mc <- function(object,
 #' @noRd
 #' @keywords internal
 #' @exportS3Method print summary.mc
-print.summary.mc <- function(x,
-                             ...) {
+print.summary.mc <- function(
+  x,
+  ...
+) {
   print_summary <- attr(
     x = x,
     which = "print_summary"

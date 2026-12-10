@@ -1,10 +1,7 @@
 ## ---- test-external-betaMC-r-sq-mlm
 lapply(
   X = 1,
-  FUN = function(i,
-                 text,
-                 n,
-                 tol) {
+  FUN = function(i, text, n, tol) {
     set.seed(seed = 42)
     message(text)
     if (!exists(x = "nas1982")) {
@@ -29,20 +26,29 @@ lapply(
         empirical = TRUE
       )
     )
-    object <- stats::lm(formula = QUALITY ~ NARTIC + PCTGRT + PCTSUPP, data = df)
+    object <- stats::lm(
+      formula = QUALITY ~ NARTIC + PCTGRT + PCTSUPP,
+      data = df
+    )
     rsq <- RSqMC(object = MC(object = object, type = "hc0"))
     model <- paste(
       "QUALITY ~ NARTIC + PCTGRT + PCTSUPP;",
       "QUALITY ~~ sigmasq * QUALITY;",
       "rsq := 1 - sigmasq;",
-      "adj := 1 - ((", n, " - 1) / (", n, " - 4)) * (1 - rsq)"
+      "adj := 1 - ((",
+      n,
+      " - 1) / (",
+      n,
+      " - 4)) * (1 - rsq)"
     )
     lav <- lavaan::sem(
       model = model,
       data = df,
       estimator = "MLM"
     )
-    std <- semmcci:::summary.semmcci(semmcci::MCStd(mc = semmcci::MC(lav = lav)))
+    std <- semmcci:::summary.semmcci(
+      object = semmcci::MCStd(mc = semmcci::MC(lav = lav))
+    )
     testthat::test_that(
       desc = paste(text, "coef"),
       code = {
@@ -63,7 +69,8 @@ lapply(
         testthat::expect_true(
           object = all(
             abs(
-              x = sqrt(x = diag(x = stats::vcov(object = rsq))) - std[c("rsq", "adj"), "se"]
+              x = sqrt(x = diag(x = stats::vcov(object = rsq))) -
+                std[c("rsq", "adj"), "se"]
             ) <= tol
           )
         )
@@ -76,7 +83,8 @@ lapply(
         testthat::expect_true(
           object = all(
             abs(
-              x = stats::confint(object = rsq)[, 1] - std[c("rsq", "adj"), "2.5%"]
+              x = stats::confint(object = rsq)[, 1] -
+                std[c("rsq", "adj"), "2.5%"]
             ) <= tol
           )
         )
@@ -89,7 +97,8 @@ lapply(
         testthat::expect_true(
           object = all(
             abs(
-              x = stats::confint(object = rsq)[, 2] - std[c("rsq", "adj"), "97.5%"]
+              x = stats::confint(object = rsq)[, 2] -
+                std[c("rsq", "adj"), "97.5%"]
             ) <= tol
           )
         )

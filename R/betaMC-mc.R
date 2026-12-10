@@ -163,17 +163,19 @@
 #' @family Beta Monte Carlo Functions
 #' @keywords betaMC mc
 #' @export
-MC <- function(object,
-               R = 20000L,
-               type = "hc3",
-               g1 = 1,
-               g2 = 1.5,
-               k = 0.7,
-               decomposition = "eigen",
-               pd = TRUE,
-               tol = 1e-06,
-               fixed_x = FALSE,
-               seed = NULL) {
+MC <- function(
+  object,
+  R = 20000L,
+  type = "hc3",
+  g1 = 1,
+  g2 = 1.5,
+  k = 0.7,
+  decomposition = "eigen",
+  pd = TRUE,
+  tol = 1e-06,
+  fixed_x = FALSE,
+  seed = NULL
+) {
   .CheckLM(object = object)
   lm_process <- .ProcessLM(object = object)
   stopifnot(

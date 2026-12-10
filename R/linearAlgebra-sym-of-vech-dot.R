@@ -21,8 +21,10 @@
 #' @family Symmetric Functions
 #' @keywords linearAlgebra symmetric internal
 #' @noRd
-.SymofVech <- function(x,
-                       k) {
+.SymofVech <- function(
+  x,
+  k
+) {
   sym <- matrix(
     data = 0,
     nrow = k,

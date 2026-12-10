@@ -14,10 +14,12 @@
 #' @family Beta Sandwich Functions
 #' @keywords betaSandwich gamma internal
 #' @noRd
-.GammaHC <- function(d,
-                     sigmacap,
-                     qcap,
-                     n) {
+.GammaHC <- function(
+  d,
+  sigmacap,
+  qcap,
+  n
+) {
   # rows of v are vech(d_i d_i' - sigmacap), built for all observations at once
   idx <- which(
     x = lower.tri(

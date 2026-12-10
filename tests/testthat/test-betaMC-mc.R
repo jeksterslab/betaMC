@@ -1,13 +1,7 @@
 ## ---- test-betaMC-mc
 lapply(
   X = 1,
-  FUN = function(i,
-                 text,
-                 tol,
-                 n,
-                 p,
-                 beta,
-                 R) {
+  FUN = function(i, text, tol, n, p, beta, R) {
     testthat::skip_on_cran()
     # This test is based on the assumption
     # that the sampling covariance matrix
@@ -651,8 +645,12 @@ lapply(
         testthat::expect_equal(
           object = names(x = counts),
           expected = c(
-            "requested", "retained", "rejected",
-            "redraws", "exhausted", "iter"
+            "requested",
+            "retained",
+            "rejected",
+            "redraws",
+            "exhausted",
+            "iter"
           )
         )
         testthat::expect_equal(

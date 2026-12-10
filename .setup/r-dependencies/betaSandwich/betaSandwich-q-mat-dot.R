@@ -27,12 +27,14 @@
 #' @family Beta Sandwich Functions
 #' @keywords betaSandwich leverage internal
 #' @noRd
-.QMat <- function(h,
-                  k,
-                  type = "hc3",
-                  g1 = 1,
-                  g2 = 1.5,
-                  constant = 0.7) {
+.QMat <- function(
+  h,
+  k,
+  type = "hc3",
+  g1 = 1,
+  g2 = 1.5,
+  constant = 0.7
+) {
   n <- length(x = h)
   if (type %in% c("hc0", "hc1")) {
     out <- rep(

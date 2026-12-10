@@ -17,9 +17,11 @@
 #' @family R-squared Functions
 #' @keywords strRegression rsq internal
 #' @noRd
-.RSqBar <- function(rsq,
-                    k,
-                    n) {
+.RSqBar <- function(
+  rsq,
+  k,
+  n
+) {
   1 - (1 - rsq) * (
     (n - 1) / (n - k)
   )

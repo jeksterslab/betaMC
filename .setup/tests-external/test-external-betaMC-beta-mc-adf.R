@@ -1,10 +1,7 @@
 ## ---- test-external-betaMC-beta-mc-adf
 lapply(
   X = 1,
-  FUN = function(i,
-                 text,
-                 n,
-                 tol) {
+  FUN = function(i, text, n, tol) {
     set.seed(seed = 42)
     message(text)
     if (!exists(x = "nas1982")) {
@@ -29,7 +26,10 @@ lapply(
         empirical = TRUE
       )
     )
-    object <- stats::lm(formula = QUALITY ~ NARTIC + PCTGRT + PCTSUPP, data = df)
+    object <- stats::lm(
+      formula = QUALITY ~ NARTIC + PCTGRT + PCTSUPP,
+      data = df
+    )
     mc <- BetaMC(object = MC(object = object, type = "adf"))
     model <- "QUALITY ~ b1 * NARTIC + b2 * PCTGRT + b3 * PCTSUPP"
     lav <- lavaan::sem(
@@ -37,7 +37,9 @@ lapply(
       data = df,
       estimator = "WLS"
     )
-    std <- semmcci:::summary.semmcci(semmcci::MCStd(mc = semmcci::MC(lav = lav)))
+    std <- semmcci:::summary.semmcci(
+      object = semmcci::MCStd(mc = semmcci::MC(lav = lav))
+    )
     testthat::test_that(
       desc = paste(text, "coef"),
       code = {
@@ -58,7 +60,8 @@ lapply(
         testthat::expect_true(
           object = all(
             abs(
-              x = sqrt(x = diag(x = stats::vcov(object = mc))) - std[c("b1", "b2", "b3"), "se"]
+              x = sqrt(x = diag(x = stats::vcov(object = mc))) -
+                std[c("b1", "b2", "b3"), "se"]
             ) <= tol
           )
         )
@@ -71,7 +74,8 @@ lapply(
         testthat::expect_true(
           object = all(
             abs(
-              x = stats::confint(object = mc)[, 1] - std[c("b1", "b2", "b3"), "2.5%"]
+              x = stats::confint(object = mc)[, 1] -
+                std[c("b1", "b2", "b3"), "2.5%"]
             ) <= tol
           )
         )
@@ -84,7 +88,8 @@ lapply(
         testthat::expect_true(
           object = all(
             abs(
-              x = stats::confint(object = mc)[, 2] - std[c("b1", "b2", "b3"), "97.5%"]
+              x = stats::confint(object = mc)[, 2] -
+                std[c("b1", "b2", "b3"), "97.5%"]
             ) <= tol
           )
         )

@@ -84,8 +84,10 @@
 #' @family Beta Monte Carlo Functions
 #' @keywords betaMC deltarsq
 #' @export
-DeltaRSqMC <- function(object,
-                       alpha = c(0.05, 0.01, 0.001)) {
+DeltaRSqMC <- function(
+  object,
+  alpha = c(0.05, 0.01, 0.001)
+) {
   sr <- SCorMC(object = object)
   out <- list(
     call = match.call(),

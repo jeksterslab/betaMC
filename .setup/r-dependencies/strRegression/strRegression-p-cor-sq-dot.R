@@ -15,8 +15,10 @@
 #' @family Partial Correlation Functions
 #' @keywords strRegression pcor internal
 #' @noRd
-.PCorSq <- function(srsq,
-                    rsq) {
+.PCorSq <- function(
+  srsq,
+  rsq
+) {
   srsq / (
     1 - (
       rsq - srsq

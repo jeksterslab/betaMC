@@ -28,9 +28,11 @@
 #' @family Vectorization Functions
 #' @keywords linearAlgebra vectorization internal
 #' @noRd
-.DiagofVech <- function(x,
-                        k,
-                        loc = FALSE) {
+.DiagofVech <- function(
+  x,
+  k,
+  loc = FALSE
+) {
   if (length(x = x) == 1) {
     if (loc) {
       out <- 1

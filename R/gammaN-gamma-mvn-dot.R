@@ -23,8 +23,10 @@
 #' @family gammaN Functions
 #' @keywords gammaN gamma internal
 #' @noRd
-.GammaN <- function(sigmacap,
-                    pinv_of_dcap) {
+.GammaN <- function(
+  sigmacap,
+  pinv_of_dcap
+) {
   2 * pinv_of_dcap %*% (
     tcrossprod(
       x = kronecker(

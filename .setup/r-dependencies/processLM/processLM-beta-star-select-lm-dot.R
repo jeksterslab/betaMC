@@ -13,9 +13,11 @@
 #' @family Process lm Functions
 #' @keywords processLM internal
 #' @noRd
-.BetaStarSelectLM <- function(lm_process,
-                              std_y = TRUE,
-                              std_x) {
+.BetaStarSelectLM <- function(
+  lm_process,
+  std_y = TRUE,
+  std_x
+) {
   out <- .BetaStarSelect(
     betastar = lm_process$betastar,
     sigmay = lm_process$sigma[1],

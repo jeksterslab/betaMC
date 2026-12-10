@@ -47,8 +47,10 @@
 #' @family Standardized Slopes Functions
 #' @keywords strRegression slopesstd internal
 #' @noRd
-.BetaStarofRho <- function(rhocap,
-                           k) {
+.BetaStarofRho <- function(
+  rhocap,
+  k
+) {
   .Vec(
     x = solve(
       a = rhocap[

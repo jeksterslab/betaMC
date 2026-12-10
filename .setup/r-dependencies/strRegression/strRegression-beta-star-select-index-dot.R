@@ -16,8 +16,10 @@
 #' @family Structure of Regression Functions
 #' @keywords strRegression internal
 #' @noRd
-.BetaStarSelectIndex <- function(std_x,
-                                 xnames) {
+.BetaStarSelectIndex <- function(
+  std_x,
+  xnames
+) {
   if (is.null(x = std_x)) {
     out <- rep(x = TRUE, times = length(x = xnames))
   } else {

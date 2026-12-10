@@ -41,10 +41,12 @@
 #'
 #' @keywords methods
 #' @export
-print.betamc <- function(x,
-                         alpha = NULL,
-                         digits = 4,
-                         ...) {
+print.betamc <- function(
+  x,
+  alpha = NULL,
+  digits = 4,
+  ...
+) {
   print.summary.betamc(
     x = summary.betamc(
       object = x,
@@ -110,10 +112,12 @@ print.betamc <- function(x,
 #'
 #' @keywords methods
 #' @export
-summary.betamc <- function(object,
-                           alpha = NULL,
-                           digits = 4,
-                           ...) {
+summary.betamc <- function(
+  object,
+  alpha = NULL,
+  digits = 4,
+  ...
+) {
   ci <- .CI(
     object = object,
     alpha = alpha
@@ -145,8 +149,10 @@ summary.betamc <- function(object,
 #' @noRd
 #' @keywords internal
 #' @exportS3Method print summary.betamc
-print.summary.betamc <- function(x,
-                                 ...) {
+print.summary.betamc <- function(
+  x,
+  ...
+) {
   print_summary <- attr(
     x = x,
     which = "print_summary"
@@ -228,8 +234,10 @@ print.summary.betamc <- function(x,
 #'
 #' @keywords methods
 #' @export
-vcov.betamc <- function(object,
-                        ...) {
+vcov.betamc <- function(
+  object,
+  ...
+) {
   thetahatstar <- unname(
     obj = as.matrix(x = object$thetahatstar)
   )
@@ -270,8 +278,10 @@ vcov.betamc <- function(object,
 #'
 #' @keywords methods
 #' @export
-coef.betamc <- function(object,
-                        ...) {
+coef.betamc <- function(
+  object,
+  ...
+) {
   object$est
 }
 
@@ -315,10 +325,12 @@ coef.betamc <- function(object,
 #'
 #' @keywords methods
 #' @export
-confint.betamc <- function(object,
-                           parm = NULL,
-                           level = 0.95,
-                           ...) {
+confint.betamc <- function(
+  object,
+  parm = NULL,
+  level = 0.95,
+  ...
+) {
   if (is.null(x = parm)) {
     parm <- seq_along(
       along.with = object$est

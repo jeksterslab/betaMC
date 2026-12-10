@@ -1,13 +1,7 @@
 ## ---- test-betaMC-mc-fixed-x-mi
 lapply(
   X = 1,
-  FUN = function(i,
-                 text,
-                 tol,
-                 n,
-                 p,
-                 beta,
-                 R) {
+  FUN = function(i, text, tol, n, p, beta, R) {
     testthat::skip_on_cran()
     # This test is based on the assumption
     # that the sampling covariance matrix

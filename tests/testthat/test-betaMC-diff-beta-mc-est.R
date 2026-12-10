@@ -1,10 +1,7 @@
 ## ---- test-betaMC-diff-beta-mc-est
 lapply(
   X = 1,
-  FUN = function(i,
-                 text,
-                 R,
-                 tol) {
+  FUN = function(i, text, R, tol) {
     testthat::skip_on_cran()
     message(text)
 

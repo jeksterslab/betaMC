@@ -16,10 +16,12 @@
 #' @family Process lm Functions
 #' @keywords processLM lm internal
 #' @noRd
-.Dif <- function(beta,
-                 betastar,
-                 p,
-                 xnames) {
+.Dif <- function(
+  beta,
+  betastar,
+  p,
+  xnames
+) {
   if (p > 1) {
     dif_idx <- utils::combn(
       x = seq_len(length.out = p),

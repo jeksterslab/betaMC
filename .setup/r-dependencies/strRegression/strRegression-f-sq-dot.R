@@ -19,8 +19,10 @@
 #' @family Structure of Regression Functions
 #' @keywords strRegression internal
 #' @noRd
-.FSq <- function(rsq,
-                 spcor) {
+.FSq <- function(
+  rsq,
+  spcor
+) {
   rsq <- as.vector(x = rsq)
   out <- cbind(
     fsq = rsq / (1 - rsq),
