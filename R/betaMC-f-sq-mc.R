@@ -67,8 +67,10 @@
 #' @family Beta Monte Carlo Functions
 #' @keywords betaMC fsq
 #' @export
-FSqMC <- function(object,
-                  alpha = c(0.05, 0.01, 0.001)) {
+FSqMC <- function(
+  object,
+  alpha = c(0.05, 0.01, 0.001)
+) {
   stopifnot(
     inherits(
       x = object,

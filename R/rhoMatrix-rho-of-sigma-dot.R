@@ -24,8 +24,10 @@
 #' @family Correlation Functions
 #' @keywords rhoMatrix correlation internal
 #' @noRd
-.RhoofSigma <- function(x,
-                        q) {
+.RhoofSigma <- function(
+  x,
+  q
+) {
   q * x * rep(
     x = q,
     each = dim(x = x)[1]

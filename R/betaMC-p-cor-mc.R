@@ -59,8 +59,10 @@
 #' @family Beta Monte Carlo Functions
 #' @keywords betaMC pcor
 #' @export
-PCorMC <- function(object,
-                   alpha = c(0.05, 0.01, 0.001)) {
+PCorMC <- function(
+  object,
+  alpha = c(0.05, 0.01, 0.001)
+) {
   stopifnot(
     inherits(
       x = object,

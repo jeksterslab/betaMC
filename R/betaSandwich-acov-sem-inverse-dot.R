@@ -13,8 +13,10 @@
 #' @family Beta Sandwich Functions
 #' @keywords betaSandwich acov internal
 #' @noRd
-.ACovSEMInverse <- function(jcap,
-                            acov) {
+.ACovSEMInverse <- function(
+  jcap,
+  acov
+) {
   t(x = jcap) %*% chol2inv(
     x = chol(x = acov)
   ) %*% jcap

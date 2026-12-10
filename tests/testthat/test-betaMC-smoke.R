@@ -3,8 +3,7 @@
 # functions run. rProject writes this file once; it is yours after that.
 lapply(
   X = 1,
-  FUN = function(i,
-                 text) {
+  FUN = function(i, text) {
     testthat::test_that(
       desc = paste(text, "the package loads"),
       code = {

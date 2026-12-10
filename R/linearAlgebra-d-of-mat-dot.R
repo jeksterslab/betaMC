@@ -27,10 +27,12 @@
 #' @family Scaling Functions
 #' @keywords linearAlgebra scaling internal
 #' @noRd
-.DofMat <- function(x,
-                    center,
-                    n,
-                    k) {
+.DofMat <- function(
+  x,
+  center,
+  n,
+  k
+) {
   x - rep(
     x = center,
     times = rep(

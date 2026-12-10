@@ -1,8 +1,7 @@
 ## ---- test-betaMC-lm-check
 lapply(
   X = 1,
-  FUN = function(i,
-                 text) {
+  FUN = function(i, text) {
     message(text)
     testthat::test_that(
       desc = paste(text, "unsupported models"),

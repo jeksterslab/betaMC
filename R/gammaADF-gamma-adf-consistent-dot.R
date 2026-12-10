@@ -47,9 +47,11 @@
 #' @family gammaADF Functions
 #' @keywords gammaADF gamma internal
 #' @noRd
-.GammaADFConsistent <- function(d,
-                                vechsigmacap_consistent,
-                                n) {
+.GammaADFConsistent <- function(
+  d,
+  vechsigmacap_consistent,
+  n
+) {
   # rows of v are vech(d_i d_i'), built for all observations at once
   idx <- which(
     x = lower.tri(

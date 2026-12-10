@@ -12,13 +12,15 @@
 #' @family Beta Monte Carlo Functions
 #' @keywords mc internal
 #' @noRd
-.Cov <- function(lm_process,
-                 type,
-                 g1,
-                 g2,
-                 k,
-                 jcap = NULL,
-                 fixed_x) {
+.Cov <- function(
+  lm_process,
+  type,
+  g1,
+  g2,
+  k,
+  jcap = NULL,
+  fixed_x
+) {
   if (is.null(x = jcap)) {
     jcap <- .J(
       lm_process = lm_process,

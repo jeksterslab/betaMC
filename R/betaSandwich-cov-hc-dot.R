@@ -22,10 +22,12 @@
 #' @family Beta Sandwich Functions
 #' @keywords betaSandwich cov internal
 #' @noRd
-.CovHC <- function(acov,
-                   type,
-                   n,
-                   df) {
+.CovHC <- function(
+  acov,
+  type,
+  n,
+  df
+) {
   nstar <- ((n - 1)^2) / n
   out <- (1 / nstar) * acov
   if (type == "hc1") {

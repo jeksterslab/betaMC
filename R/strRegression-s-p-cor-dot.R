@@ -22,8 +22,10 @@
 #' @family Semipartial Correlation Functions
 #' @keywords strRegression spcor internal
 #' @noRd
-.SPCor <- function(betastar,
-                   sigmacapx) {
+.SPCor <- function(
+  betastar,
+  sigmacapx
+) {
   betastar * sqrt(
     x = 1 / diag(
       x = chol2inv(

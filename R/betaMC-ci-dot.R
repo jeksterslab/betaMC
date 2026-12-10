@@ -15,8 +15,10 @@
 #' @family Beta Monte Carlo Functions
 #' @keywords betaMC ci internal
 #' @noRd
-.CI <- function(object,
-                alpha = NULL) {
+.CI <- function(
+  object,
+  alpha = NULL
+) {
   if (is.null(x = alpha)) {
     alpha <- object$args$alpha
   }

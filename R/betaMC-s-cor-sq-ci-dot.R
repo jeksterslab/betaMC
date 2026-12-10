@@ -14,7 +14,8 @@
 #' @noRd
 .SCorSqCI <- function(est, ci) {
   stopifnot(
-    is.matrix(x = ci), ncol(x = ci) == 2L,
+    is.matrix(x = ci),
+    ncol(x = ci) == 2L,
     !is.null(x = rownames(x = ci)),
     all(x = rownames(x = ci) %in% names(x = est)),
     all(x = ci[, 1] <= ci[, 2], na.rm = TRUE)

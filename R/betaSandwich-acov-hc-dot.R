@@ -16,9 +16,11 @@
 #' @family Beta Sandwich Functions
 #' @keywords betaSandwich acov internal
 #' @noRd
-.ACovHC <- function(jcap,
-                    gammacap,
-                    gammacap_mvn) {
+.ACovHC <- function(
+  jcap,
+  gammacap,
+  gammacap_mvn
+) {
   inversemvn <- chol2inv(
     x = chol(x = gammacap_mvn)
   )

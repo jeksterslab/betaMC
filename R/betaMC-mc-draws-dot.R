@@ -32,16 +32,18 @@
 #' @family Beta Monte Carlo Functions
 #' @keywords betaMC mc internal
 #' @noRd
-.MCDraws <- function(scale,
-                     location,
-                     lm_process,
-                     fixed_x = FALSE,
-                     vechsigmacapx = NULL,
-                     R = 20000L,
-                     decomposition = "eigen",
-                     pd = TRUE,
-                     tol = 1e-06,
-                     seed = NULL) {
+.MCDraws <- function(
+  scale,
+  location,
+  lm_process,
+  fixed_x = FALSE,
+  vechsigmacapx = NULL,
+  R = 20000L,
+  decomposition = "eigen",
+  pd = TRUE,
+  tol = 1e-06,
+  seed = NULL
+) {
   draws <- .MCLM(
     scale = scale,
     location = location,

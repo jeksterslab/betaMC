@@ -61,17 +61,19 @@
 #' @family Process lm Functions
 #' @keywords processLM mc internal
 #' @noRd
-.MCLM <- function(scale,
-                  location,
-                  p,
-                  fixed_x = FALSE,
-                  vechsigmacapx = NULL,
-                  R = 20000L,
-                  decomposition = "eigen",
-                  pd = TRUE,
-                  tol = 1e-06,
-                  iter = 1000L,
-                  seed = NULL) {
+.MCLM <- function(
+  scale,
+  location,
+  p,
+  fixed_x = FALSE,
+  vechsigmacapx = NULL,
+  R = 20000L,
+  decomposition = "eigen",
+  pd = TRUE,
+  tol = 1e-06,
+  iter = 1000L,
+  seed = NULL
+) {
   if (!is.null(x = seed)) {
     set.seed(seed = seed)
   }

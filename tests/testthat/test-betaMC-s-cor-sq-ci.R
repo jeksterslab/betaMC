@@ -8,7 +8,8 @@ lapply(
       code = {
         ci <- matrix(
           data = c(-0.6, -0.2, 0.1, 0.4, -0.2, 0.3, 0, 0.5, NA, 0.4),
-          ncol = 2, byrow = TRUE,
+          ncol = 2,
+          byrow = TRUE,
           dimnames = list(letters[1:5], c("lower", "upper"))
         )
         est <- stats::setNames(
