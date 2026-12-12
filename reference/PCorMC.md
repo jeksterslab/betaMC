@@ -125,7 +125,7 @@ coef(object = out)
 vcov(object = out)
 #>              NARTIC      PCTGRT     PCTSUPP
 #> NARTIC  0.014673325 0.002652911 0.003185375
-#> PCTGRT  0.002652911 0.014876060 0.001558141
+#> PCTGRT  0.002652911 0.014876061 0.001558141
 #> PCTSUPP 0.003185375 0.001558141 0.012925442
 confint(object = out, level = 0.95)
 #>              2.5 %    97.5 %
