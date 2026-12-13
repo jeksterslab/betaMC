@@ -33,7 +33,7 @@
 `#> [1] microbenchmark_1.5.0 boot_1.3-32          betaMC_1.3.5        `\
 `#> `\
 `#> loaded via a namespace (and not attached):`\
-`#>  [1] vctrs_0.7.3      progressr_1.1.0  rProject_0.0.105 cli_3.6.6.9000  `\
+`#>  [1] vctrs_0.7.3      progressr_1.1.0  rProject_0.0.107 cli_3.6.6.9000  `\
 `#>  [5] knitr_1.52       rlang_1.3.0      xfun_0.63        otel_0.3.0      `\
 `#>  [9] purrr_1.2.2      generics_0.1.4   mice_3.20.0      glue_1.8.1      `\
 `#> [13] backports_1.5.1  nnet_7.3-21      rprojroot_2.1.1  grid_4.6.2      `\
@@ -48,7 +48,7 @@
 `utils``::`[`installed.packages`](https://rdrr.io/r/utils/installed.packages.html)`(``)``[``, `[`c`](https://rdrr.io/r/base/c.html)`(``"Package"``, ``"Version"``)``]`\
 `#>                   Package             Version     `\
 `#> betaMC            "betaMC"            "1.3.5"     `\
-`#> rProject          "rProject"          "0.0.105"   `\
+`#> rProject          "rProject"          "0.0.107"   `\
 `#> abind             "abind"             "1.4-8"     `\
 `#> Amelia            "Amelia"            "1.8.3"     `\
 `#> arm               "arm"               "1.15-4"    `\
@@ -468,10 +468,10 @@
     #> Socket(s):                               1
     #> Stepping:                                0
     #> Frequency boost:                         enabled
-    #> CPU(s) scaling MHz:                      74%
+    #> CPU(s) scaling MHz:                      78%
     #> CPU max MHz:                             5060.9761
     #> CPU min MHz:                             1219.5129
-    #> BogoMIPS:                                4990.41
+    #> BogoMIPS:                                4990.77
     #> Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good amd_lbr_v2 nopl xtopology nonstop_tsc cpuid extd_apicid aperfmperf rapl pni pclmulqdq monitor ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand lahf_lm cmp_legacy svm extapic cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw ibs skinit wdt tce topoext perfctr_core perfctr_nb bpext perfctr_llc mwaitx cpuid_fault cpb cat_l3 cdp_l3 hw_pstate ssbd mba perfmon_v2 ibrs ibpb stibp ibrs_enhanced vmmcall fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid cqm rdt_a avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local user_shstk avx_vnni avx512_bf16 clzero irperf xsaveerptr rdpru wbnoinvd cppc arat npt lbrv svm_lock nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold v_vmsave_vmload vgif x2avic v_spec_ctrl vnmi avx512vbmi umip pku ospke avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid bus_lock_detect movdiri movdir64b overflow_recov succor smca fsrm avx512_vp2intersect flush_l1d amd_lbr_pmc_freeze
     #> Virtualization:                          AMD-V
     #> L1d cache:                               768 KiB (16 instances)
@@ -503,6 +503,6 @@
 ## Memory
 
     #>                total        used        free      shared  buff/cache   available
-    #> Mem:            44Gi       4.6Gi        26Gi        14Mi        13Gi        39Gi
+    #> Mem:            44Gi       8.1Gi        30Gi        13Mi       6.4Gi        36Gi
     #> Swap:           22Gi          0B        22Gi
-    #> Total:          66Gi       4.6Gi        49Gi
+    #> Total:          66Gi       8.1Gi        53Gi
