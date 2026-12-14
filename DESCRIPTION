@@ -37,6 +37,7 @@ Suggests:
     knitr,
     rmarkdown,
     testthat,
+    numDeriv,
     MASS,
     mice,
     Amelia
